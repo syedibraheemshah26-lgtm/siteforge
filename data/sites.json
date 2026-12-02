@@ -1,0 +1,588 @@
+[
+  {
+    "id": "vektor-cloud",
+    "siteName": "Vektor Cloud",
+    "tagline": "Edge compute, instant rollbacks, and observability built for lean engineering teams.",
+    "contactEmail": "hello@vektorcloud.dev",
+    "contactPhone": "+1 (415) 890-4410",
+    "address": "548 Market Street, Suite 410",
+    "city": "San Francisco",
+    "primaryCtaLabel": "Start Trial",
+    "primaryCtaTarget": "pricing",
+    "tokens": {
+      "aestheticId": "silicon-linear",
+      "mode": "dark",
+      "accentOverride": "",
+      "fontPairingId": "tech-outfit",
+      "radiusScale": "balanced",
+      "density": "standard",
+      "surfaceStyle": "bordered",
+      "backdropPattern": "dots",
+      "gradient": {
+        "enabled": false,
+        "type": "linear",
+        "angle": 135,
+        "stops": [
+          "#2563EB",
+          "#06B6D4"
+        ],
+        "applyToButtons": true,
+        "applyToHeadings": false,
+        "applyToHero": true,
+        "applyToCards": false,
+        "applyToBackdrop": true
+      }
+    },
+    "customCss": "",
+    "customJs": "",
+    "updatedAt": "2026-12-02T10:14:41.340Z",
+    "pages": [
+      {
+        "id": "page-home",
+        "title": "Home",
+        "slug": "index",
+        "showInNav": true,
+        "description": "Vektor Cloud — Edge compute and observability platform.",
+        "sections": [
+          {
+            "id": "saas-hero",
+            "type": "hero-centered",
+            "visible": true,
+            "eyebrow": "Infrastructure 3.0",
+            "heading": "Deploy global workloads in fourteen seconds flat",
+            "subheading": "Zero-config regional routing, deterministic rollbacks, and live trace inspection from a single CLI.",
+            "primaryCtaLabel": "Explore Pricing",
+            "primaryCtaTarget": "pricing",
+            "secondaryCtaLabel": "Platform Capabilities",
+            "secondaryCtaTarget": "features",
+            "items": [
+              {
+                "id": "sh-1",
+                "title": "99.99% Uptime",
+                "description": "Backed by contractual SLA"
+              },
+              {
+                "id": "sh-2",
+                "title": "24 Edge Regions",
+                "description": "Sub-30ms median TTFB"
+              },
+              {
+                "id": "sh-3",
+                "title": "Zero Cold Starts",
+                "description": "Persistent V8 isolates"
+              }
+            ]
+          },
+          {
+            "id": "saas-logos",
+            "type": "logo-strip",
+            "visible": true,
+            "eyebrow": "Running Production Workloads At",
+            "items": [
+              {
+                "id": "sl-1",
+                "title": "Northstar AI",
+                "description": "Inference"
+              },
+              {
+                "id": "sl-2",
+                "title": "LedgerFlow",
+                "description": "Treasury"
+              },
+              {
+                "id": "sl-3",
+                "title": "ParcelGrid",
+                "description": "Routing"
+              },
+              {
+                "id": "sl-4",
+                "title": "Kestrel Bio",
+                "description": "Genomics"
+              },
+              {
+                "id": "sl-5",
+                "title": "MetricLabs",
+                "description": "Telemetry"
+              }
+            ]
+          },
+          {
+            "id": "saas-bento",
+            "type": "bento-grid",
+            "visible": true,
+            "eyebrow": "Core Architecture",
+            "heading": "Every primitive unified under one runtime",
+            "items": [
+              {
+                "id": "sb-1",
+                "title": "Instant Atomic Rollbacks",
+                "description": "Every deployment retains an immutable snapshot. Revert production traffic in under 300ms with one command.",
+                "meta": "Deployments",
+                "span": "wide"
+              },
+              {
+                "id": "sb-2",
+                "title": "Distributed KV & SQL",
+                "description": "Read-replicas placed adjacent to your compute workers.",
+                "meta": "Storage",
+                "span": "normal"
+              },
+              {
+                "id": "sb-3",
+                "title": "Live Request Tail",
+                "description": "Stream structured JSON logs and latency histograms in real time.",
+                "meta": "Observability",
+                "span": "normal"
+              },
+              {
+                "id": "sb-4",
+                "title": "Private Mesh Networking",
+                "description": "Mutual TLS tunnels connecting your cloud VPC directly to edge nodes without public ingress.",
+                "meta": "Security",
+                "span": "wide"
+              }
+            ]
+          },
+          {
+            "id": "saas-metrics",
+            "type": "metrics-strip",
+            "visible": true,
+            "eyebrow": "Benchmark Telemetry",
+            "heading": "Measured across 1.4 billion daily requests",
+            "items": [
+              {
+                "id": "sm-1",
+                "title": "19ms",
+                "subtitle": "Median Global Latency",
+                "description": "Measured p50 across 24 PoPs"
+              },
+              {
+                "id": "sm-2",
+                "title": "14s",
+                "subtitle": "Build-to-Edge Deploy",
+                "description": "Incremental Rust pipeline"
+              },
+              {
+                "id": "sm-3",
+                "title": "42%",
+                "subtitle": "Lower Cloud Spend",
+                "description": "Compared to idle VM clusters"
+              },
+              {
+                "id": "sm-4",
+                "title": "24/7",
+                "subtitle": "Engineer Support",
+                "description": "Direct Slack escalation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "page-features",
+        "title": "Features",
+        "slug": "features",
+        "showInNav": true,
+        "description": "Detailed capabilities of the Vektor Cloud runtime.",
+        "sections": [
+          {
+            "id": "feat-list",
+            "type": "numbered-list",
+            "visible": true,
+            "eyebrow": "Runtime Capabilities",
+            "heading": "Engineered from the kernel up for predictability",
+            "items": [
+              {
+                "id": "fl-1",
+                "title": "01. Deterministic Builds & Preview URLs",
+                "description": "Every pull request receives an isolated preview environment with seeded test fixtures.",
+                "meta": "CI / CD"
+              },
+              {
+                "id": "fl-2",
+                "title": "02. Per-Tenant Rate Limiting",
+                "description": "Enforce token-bucket quotas at the edge before requests ever reach origin databases.",
+                "meta": "Traffic Control"
+              },
+              {
+                "id": "fl-3",
+                "title": "03. OpenTelemetry Native Export",
+                "description": "Forward traces and spans to Honeycomb, Datadog, or Grafana with zero agent overhead.",
+                "meta": "Telemetry"
+              }
+            ]
+          },
+          {
+            "id": "feat-cta",
+            "type": "cta-banner",
+            "visible": true,
+            "eyebrow": "Ready to Migrate",
+            "heading": "Move your first service in under ten minutes",
+            "subheading": "Import an existing Dockerfile or Node project with zero rewrites.",
+            "primaryCtaLabel": "Compare Plans",
+            "primaryCtaTarget": "pricing",
+            "secondaryCtaLabel": "Talk to Engineering",
+            "secondaryCtaTarget": "contact",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "page-pricing",
+        "title": "Pricing",
+        "slug": "pricing",
+        "showInNav": true,
+        "description": "Transparent plans for solo developers, growing teams, and enterprises.",
+        "sections": [
+          {
+            "id": "price-matrix",
+            "type": "pricing-tiers",
+            "visible": true,
+            "eyebrow": "Predictable Billing",
+            "heading": "Pay for compute you actually run",
+            "subheading": "All plans include automatic TLS, DDoS mitigation, and unlimited preview environments.",
+            "items": [
+              {
+                "id": "pt-1",
+                "title": "Developer",
+                "subtitle": "For side projects & prototypes",
+                "meta": "$0 / mo",
+                "description": "Generous sandbox to test edge workloads and CI previews.",
+                "features": [
+                  "100,000 requests/day",
+                  "3 team seats",
+                  "Community forum support"
+                ],
+                "linkLabel": "Start Free",
+                "linkTarget": "contact"
+              },
+              {
+                "id": "pt-2",
+                "title": "Scale",
+                "subtitle": "For production SaaS teams",
+                "meta": "$89 / mo",
+                "description": "High-throughput clusters with multi-region KV and SLA.",
+                "features": [
+                  "25M requests included",
+                  "Unlimited seats & previews",
+                  "99.99% uptime SLA"
+                ],
+                "highlighted": true,
+                "linkLabel": "Start 14-Day Trial",
+                "linkTarget": "contact"
+              },
+              {
+                "id": "pt-3",
+                "title": "Dedicated",
+                "subtitle": "For regulated workloads",
+                "meta": "Custom",
+                "description": "Isolated hardware, SOC 2 reports, and custom VPC peering.",
+                "features": [
+                  "Single-tenant PoPs",
+                  "HIPAA / BAA ready",
+                  "Dedicated solutions engineer"
+                ],
+                "linkLabel": "Request Architecture Call",
+                "linkTarget": "contact"
+              }
+            ]
+          },
+          {
+            "id": "price-faq",
+            "type": "faq-accordion",
+            "visible": true,
+            "eyebrow": "Billing Questions",
+            "heading": "Answers before you commit",
+            "items": [
+              {
+                "id": "pf-1",
+                "title": "What happens if our traffic spikes unexpectedly?",
+                "description": "We never shut off production traffic. Overages are billed smoothly at $0.40 per million requests."
+              },
+              {
+                "id": "pf-2",
+                "title": "Can we self-host or export our configuration?",
+                "description": "Yes, every workspace exports a standard Terraform and Docker Compose manifest."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "page-contact",
+        "title": "Contact",
+        "slug": "contact",
+        "showInNav": true,
+        "description": "Reach the Vektor Cloud engineering and sales team.",
+        "sections": [
+          {
+            "id": "saas-contact",
+            "type": "contact-form",
+            "visible": true,
+            "eyebrow": "Solutions Engineering",
+            "heading": "Speak directly with an infrastructure engineer",
+            "subheading": "No scripted sales decks — bring your architecture diagram.",
+            "primaryCtaLabel": "Request Technical Call",
+            "items": [
+              {
+                "id": "sc-1",
+                "title": "Response SLA",
+                "description": "Under 2 business hours for Scale inquiries"
+              },
+              {
+                "id": "sc-2",
+                "title": "Security Packet",
+                "description": "SOC 2 Type II & pen-test summary on request"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "customComponents": []
+  },
+  {
+    "id": "qasr-e-zaiqa",
+    "siteName": "Qasr-e-Zaiqa",
+    "tagline": "Charcoal mutton karahi, slow-simmered nihari, and family dastarkhwan in Rawalpindi.",
+    "contactEmail": "reservations@qasrezaiqa.pk",
+    "contactPhone": "+92 300 5184920",
+    "address": "Chaklala Scheme III, Commercial Market",
+    "city": "Rawalpindi",
+    "primaryCtaLabel": "Book a Table",
+    "primaryCtaTarget": "reservations",
+    "tokens": {
+      "aestheticId": "crimson-monograph",
+      "mode": "light",
+      "accentOverride": "",
+      "fontPairingId": "monograph-bodoni",
+      "radiusScale": "sharp",
+      "density": "airy",
+      "surfaceStyle": "bordered",
+      "backdropPattern": "none",
+      "gradient": {
+        "enabled": false,
+        "type": "linear",
+        "angle": 135,
+        "stops": [
+          "#2563EB",
+          "#06B6D4"
+        ],
+        "applyToButtons": true,
+        "applyToHeadings": false,
+        "applyToHero": true,
+        "applyToCards": false,
+        "applyToBackdrop": true
+      }
+    },
+    "customCss": "",
+    "customJs": "",
+    "updatedAt": "2026-12-02T10:14:41.340Z",
+    "pages": [
+      {
+        "id": "p-home",
+        "title": "Home",
+        "slug": "index",
+        "showInNav": true,
+        "description": "Qasr-e-Zaiqa — Heritage Charcoal Grill & Family Dining in Rawalpindi.",
+        "sections": [
+          {
+            "id": "res-hero",
+            "type": "hero-split",
+            "visible": true,
+            "eyebrow": "Rawalpindi · Est. 2011",
+            "heading": "Slow fire, honest spice, and generous family tables",
+            "subheading": "Every karahi is cooked to order in seasoned iron woks over acacia charcoal, paired with hand-pulled khameeri roti.",
+            "primaryCtaLabel": "Reserve a Table",
+            "primaryCtaTarget": "reservations",
+            "secondaryCtaLabel": "Explore the Menu",
+            "secondaryCtaTarget": "menu",
+            "items": [
+              {
+                "id": "rh-1",
+                "title": "Family Dastarkhwan Hall",
+                "subtitle": "Ground & Mezzanine",
+                "description": "Quiet curtained booths and air-conditioned group tables for up to 18 guests.",
+                "meta": "Seating"
+              },
+              {
+                "id": "rh-2",
+                "title": "Open Charcoal Pit",
+                "subtitle": "Live Grill",
+                "description": "Fresh mutton chops, seekh kabab, and malai boti grilled nightly from 6 PM.",
+                "meta": "Kitchen"
+              }
+            ]
+          },
+          {
+            "id": "res-services",
+            "type": "feature-cards",
+            "visible": true,
+            "eyebrow": "House Specialties",
+            "heading": "Three pillars of our kitchen",
+            "items": [
+              {
+                "id": "rs-1",
+                "title": "Peshawari Iron Karahi",
+                "description": "Fresh Chakwal lamb simmered with vine tomatoes, crushed coriander, and green chillies.",
+                "meta": "PKR 3,450 / kg"
+              },
+              {
+                "id": "rs-2",
+                "title": "Overnight Nalli Nihari",
+                "description": "Eight-hour bone-marrow reduction served with julienned ginger and fresh tandoori naan.",
+                "meta": "Weekend Special"
+              },
+              {
+                "id": "rs-3",
+                "title": "Dawat & Valima Daigs",
+                "description": "Custom catering for 30 to 400 guests delivered piping hot across Islamabad & Rawalpindi.",
+                "meta": "Catering"
+              }
+            ]
+          },
+          {
+            "id": "res-hours",
+            "type": "hours-location",
+            "visible": true,
+            "eyebrow": "Dine-In & Takeaway",
+            "heading": "Opening Hours",
+            "subheading": "Fresh takeaway orders packed within 25 minutes by phone.",
+            "items": [
+              {
+                "id": "rhr-1",
+                "title": "Mon – Thu",
+                "description": "12:30 PM – 12:00 AM"
+              },
+              {
+                "id": "rhr-2",
+                "title": "Friday",
+                "description": "2:15 PM – 1:00 AM"
+              },
+              {
+                "id": "rhr-3",
+                "title": "Sat – Sun",
+                "description": "12:30 PM – 1:00 AM"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p-menu",
+        "title": "Menu",
+        "slug": "menu",
+        "showInNav": true,
+        "description": "Full charcoal grill, karahi, and dessert menu.",
+        "sections": [
+          {
+            "id": "menu-grid",
+            "type": "showcase-gallery",
+            "visible": true,
+            "eyebrow": "Kitchen Selection",
+            "heading": "Signature dishes prepared fresh to order",
+            "items": [
+              {
+                "id": "mg-1",
+                "title": "Charsi Mutton Karahi",
+                "subtitle": "Full Wok · Serves 4",
+                "description": "Minimalist salt-and-tomato reduction highlighting tender pasture-raised mutton.",
+                "meta": "PKR 3,850",
+                "linkLabel": "Reserve for Dinner",
+                "linkTarget": "reservations"
+              },
+              {
+                "id": "mg-2",
+                "title": "Reshmi Seekh & Malai Boti Platter",
+                "subtitle": "Charcoal Grill · Serves 3",
+                "description": "Four hand-minced skewers paired with cream-marinated chicken and mint chutney.",
+                "meta": "PKR 2,400",
+                "linkLabel": "Reserve for Dinner",
+                "linkTarget": "reservations"
+              },
+              {
+                "id": "mg-3",
+                "title": "Zafrani Pistachio Kheer",
+                "subtitle": "Clay Pot Dessert",
+                "description": "Reduced whole buffalo milk infused with Kashmiri saffron and roasted green cardamom.",
+                "meta": "PKR 550",
+                "linkLabel": "Reserve for Dinner",
+                "linkTarget": "reservations"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p-story",
+        "title": "Story",
+        "slug": "story",
+        "showInNav": true,
+        "description": "Our culinary roots and sourcing philosophy.",
+        "sections": [
+          {
+            "id": "story-prose",
+            "type": "editorial-prose",
+            "visible": true,
+            "eyebrow": "Heritage",
+            "heading": "From a twelve-table courtyard to Rawalpindi’s family table",
+            "body": "Qasr-e-Zaiqa opened in 2011 with two clay tandoors and a commitment never to rush a stockpot. Our spices are roasted whole and stone-milled each Tuesday morning.\n\nWhether hosting an intimate anniversary dinner or a lively post-match dawat, our dining room is built for unhurried conversation and generous hospitality.",
+            "items": []
+          },
+          {
+            "id": "story-quotes",
+            "type": "testimonials",
+            "visible": true,
+            "eyebrow": "Guest Notes",
+            "heading": "Remembered by regular families",
+            "items": [
+              {
+                "id": "sq-1",
+                "title": "Brig. (R) Kamran Siddiqui",
+                "subtitle": "Chaklala Scheme III Resident",
+                "description": "Consistently the cleanest family hall and truest mutton karahi in the twin cities for over a decade."
+              },
+              {
+                "id": "sq-2",
+                "title": "Ayesha & Bilal Raza",
+                "subtitle": "Hosted 80-guest Mehndi Dinner",
+                "description": "Every platter arrived at the table piping hot and the service staff handled our elders with remarkable grace."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p-res",
+        "title": "Reservations",
+        "slug": "reservations",
+        "showInNav": true,
+        "description": "Reserve a family table or inquire about event catering.",
+        "sections": [
+          {
+            "id": "res-form",
+            "type": "contact-form",
+            "visible": true,
+            "eyebrow": "Table Booking",
+            "heading": "Reserve a family booth or catering daig",
+            "subheading": "For same-evening tables after 8 PM, calling directly guarantees instant confirmation.",
+            "primaryCtaLabel": "Request Table",
+            "items": [
+              {
+                "id": "rf-1",
+                "title": "Valet Parking",
+                "description": "Complimentary parking in Commercial Market courtyard"
+              },
+              {
+                "id": "rf-2",
+                "title": "Private Family Hall",
+                "description": "Available for groups of 12 to 45 guests"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "customComponents": []
+  }
+]
